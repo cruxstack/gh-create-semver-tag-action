@@ -2,7 +2,7 @@
   "name": "gh-create-semver-tag-action",
   "private": true,
   "description": "Calculate the next semantic version from Conventional Commits and create the tag.",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "type": "module",
   "engines": {
     "node": ">=24"
